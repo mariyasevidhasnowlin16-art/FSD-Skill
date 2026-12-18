@@ -1,5 +1,5 @@
 # Project Title
-##Student CouSrse Management and Learning Progress Tracking System##
+**Student CouSrse Management and Learning Progress Tracking System**
 
 ## Project Overview
 
