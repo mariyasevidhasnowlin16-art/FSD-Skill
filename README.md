@@ -24,29 +24,21 @@ This project aims to provide an organized solution for managing student academic
 
 ## Technology Stack
 
-### Programming Language
-- Python
-
-### Data Processing
-- Pandas
-- NumPy
-
-### Data Visualization
-- Matplotlib
-- Seaborn
-
-### Machine Learning
-- Scikit-learn
-
-### Development Environment
-- Jupyter Notebook
-
-### Data Storage
-- CSV
-
-### Version Control
-- Git
-- GitHub
+Frontend
+HTML
+CSS
+JavaScript
+React.js
+Backend
+Node.js
+Express.js
+Database
+MySQL
+Version Control
+Git
+GitHub
+Deployment
+Vercel
 
 ## Project Objectives
 
