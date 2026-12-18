@@ -29,14 +29,18 @@ HTML
 CSS
 JavaScript
 React.js
+
 Backend
 Node.js
 Express.js
+
 Database
 MySQL
+
 Version Control
 Git
 GitHub
+
 Deployment
 Vercel
 
