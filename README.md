@@ -1,5 +1,5 @@
 # Project Title
-**Student Course Management and Learning Progress Tracking System**
+##Student CouSrse Management and Learning Progress Tracking System##
 
 ## Project Overview
 
@@ -13,7 +13,7 @@ This project aims to provide an organized solution for managing student academic
 
 ## Features
 
-- Student Details Management
+- Student Details Management     
 - Course Information Management
 - Attendance Monitoring
 - Study Hours Analysis
