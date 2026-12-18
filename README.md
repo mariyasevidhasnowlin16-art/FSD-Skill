@@ -24,25 +24,25 @@ This project aims to provide an organized solution for managing student academic
 
 ## Technology Stack
 
-Frontend
-HTML
-CSS
-JavaScript
-React.js
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- React.js
 
-Backend
-Node.js
-Express.js
+### Backend
+- Node.js
+- Express.js
 
-Database
-MySQL
+### Database
+- MySQL
 
-Version Control
-Git
-GitHub
+### Version Control
+- Git
+- GitHub
 
-Deployment
-Vercel
+### Deployment
+- Vercel
 
 ## Project Objectives
 
@@ -54,5 +54,5 @@ Vercel
 - To identify students who need academic improvement.
 - To present performance analysis through graphical reports.
 
-  ## Author
-  Mariya Sevidha Snowlin 
+## Author 
+Mariya Sevidha Snowlin J
